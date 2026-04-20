@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Zad2004</string>
+    <string name="hint_enter_url">Введите URL</string>
+    <string name="default_url">https://ya.ru/</string>
+    <string name="button_load">Загрузить</string>
+    <string name="button_create_pending_intent">Создать PendingIntent</string>
+</resources>
